@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f9f9f9;
+}
+
+.navbar {
+    background: #b30000;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.landing {
+    padding: 80px;
+    text-align: center;
+}
+
+.form-box, #donate {
+    margin: 40px auto;
+    width: 300px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+input, button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+}
